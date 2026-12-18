@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Maison Elite propose une selection soignee d'electromenager, luminaires et decoration pour une maison moderne, confortable et elegante."
+    />
+    <meta name="theme-color" content="#2B2D42" />
+    <meta name="author" content="Maison Elite" />
+    <meta property="og:title" content="Maison Elite - Electromenager & Decoration Maison" />
+    <meta
+      property="og:description"
+      content="Achetez des appareils pratiques et des pieces decoratives choisies pour embellir chaque piece de votre maison."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="/" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B2D42'/%3E%3Cpath d='M14 31 32 16l18 15v19a3 3 0 0 1-3 3H17a3 3 0 0 1-3-3V31Z' fill='%23F8F9FA'/%3E%3Cpath d='M25 53V38h14v15' fill='%23EF476F'/%3E%3Cpath d='M20 30h24' stroke='%232B2D42' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("theme") || "light";
+          var root = document.documentElement;
+          root.dataset.theme = theme;
+          if (theme === "dark") {
+            root.classList.add("dark");
+          }
+        } catch (error) {
+          document.documentElement.dataset.theme = "light";
+        }
+      })();
+    </script>
+    <title>Maison Elite - Electromenager & Decoration Maison</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/index.jsx"></script>
+  </body>
+</html>

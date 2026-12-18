@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title">
+  <title id="title">Maison Elite • Home appliances and décor</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#191d35"/><stop offset="1" stop-color="#383956"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffd798"/><stop offset="1" stop-color="#ef476f"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="300" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .glow{animation:breathe 5s ease-in-out infinite}
+    .line{animation:draw 1.8s ease-out both}
+    @keyframes breathe{50%{opacity:.54;transform:translateY(7px)}}
+    @keyframes draw{from{stroke-dasharray:0 800}to{stroke-dasharray:800 800}}
+    @media(prefers-reduced-motion:reduce){.glow,.line{animation:none}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#night)"/>
+    <g font-family="Verdana,sans-serif">
+      <path d="M78 68h45" stroke="#ef476f" stroke-width="5"/>
+      <text x="141" y="74" font-size="16" letter-spacing="5" fill="#ffc7ad">CASABLANCA</text>
+      <text x="72" y="183" font-size="100" font-family="Georgia,serif" fill="#fffaf1">Maison <tspan fill="#ff8096" font-style="italic">Elite</tspan></text>
+      <text x="80" y="239" font-size="19" letter-spacing="4" fill="#ced1e4">APPLIANCES  /  HOME DÉCOR</text>
+    </g>
+    <path d="M762 303V174a166 166 0 0 1 332 0v129" fill="#454769" stroke="#77799d" stroke-width="2"/>
+    <circle class="glow" cx="927" cy="149" r="108" fill="url(#sun)"/>
+    <path d="M640 300Q758 140 951 240T1250 160V320H640" fill="#249a99"/>
+    <path d="M774 302Q1067 83 1230 210V310" fill="#133f51"/>
+    <path d="M843 257V148l84-68 84 68v109Z" fill="#24283e"/>
+    <path class="line" d="M824 163l103-83 103 83M844 148v109h167V148" fill="none" stroke="#fff4e4" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M904 254v-54a23 23 0 0 1 46 0v54" fill="#ffb987"/>
+    <path d="M927 258l-51 50h184l-110-50" fill="#ffddaf"/>
+    <path d="M709 69v36m-18-18h36m404-29v22m-11-11h22" stroke="#ffdbb2" stroke-width="3" class="glow"/>
+  </g>
+</svg>

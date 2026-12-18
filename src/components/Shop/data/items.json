@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Compact Coffee Machine",
+    "price": 899,
+    "description": "A sleek coffee machine with a removable tank, compact footprint, and stable extraction for a rich daily espresso.",
+    "category": "Appliances",
+    "rating": 4.8,
+    "imgUrl": "https://placehold.co/640x520?text=Coffee+Machine"
+  },
+  {
+    "id": 2,
+    "name": "Family Air Fryer",
+    "price": 1290,
+    "description": "Large-capacity air fryer for lighter cooking, with a non-stick basket and quick programs for family meals.",
+    "category": "Kitchen",
+    "rating": 4.7,
+    "imgUrl": "https://placehold.co/640x520?text=Air+Fryer"
+  },
+  {
+    "id": 3,
+    "name": "Decorative Wall Mirror",
+    "price": 640,
+    "description": "Round mirror with a slim frame, ideal for visually opening up an entryway, bedroom, or modern living room.",
+    "category": "Decor",
+    "rating": 4.6,
+    "imgUrl": "https://placehold.co/640x520?text=Wall+Mirror"
+  },
+  {
+    "id": 4,
+    "name": "Soft Table Lamp",
+    "price": 390,
+    "description": "A warm table lamp with a textile shade, perfect for a bedside table or reading corner.",
+    "category": "Lighting",
+    "rating": 4.5,
+    "imgUrl": "https://placehold.co/640x520?text=Table+Lamp"
+  },
+  {
+    "id": 5,
+    "name": "Cordless Vacuum",
+    "price": 1790,
+    "description": "Lightweight and easy to handle with long battery life, useful accessories, and hygienic bin emptying.",
+    "category": "Cleaning",
+    "rating": 4.9,
+    "imgUrl": "https://placehold.co/640x520?text=Vacuum"
+  },
+  {
+    "id": 6,
+    "name": "High-Speed Blender",
+    "price": 720,
+    "description": "Powerful blender for smoothies, soups, and sauces, with a sturdy jar and smooth speed control.",
+    "category": "Kitchen",
+    "rating": 4.6,
+    "imgUrl": "https://placehold.co/640x520?text=Blender"
+  },
+  {
+    "id": 7,
+    "name": "Minimal Wall Clock",
+    "price": 260,
+    "description": "A silent clock with a minimal design, easy to fit into a kitchen, office, or living room.",
+    "category": "Decor",
+    "rating": 4.4,
+    "imgUrl": "https://placehold.co/640x520?text=Wall+Clock"
+  },
+  {
+    "id": 8,
+    "name": "Textured Cushion Set",
+    "price": 310,
+    "description": "A pair of decorative cushions with textured covers and a soft touch to add depth to your sofa.",
+    "category": "Textiles",
+    "rating": 4.5,
+    "imgUrl": "https://placehold.co/640x520?text=Cushions"
+  }
+]
